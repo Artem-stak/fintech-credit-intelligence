@@ -1,0 +1,16 @@
+# Raw banking data
+data/raw/
+
+# API keys and credentials
+fred_key.txt
+.env
+.env.*
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Database backups
+*.dump
+*.backup
